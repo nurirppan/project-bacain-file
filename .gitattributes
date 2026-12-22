@@ -1,0 +1,5 @@
+# File suara harus sama persis sampai ke byte terakhir, jadi git tidak boleh mengubah akhir barisnya.
+suara/model-*.txt binary
+*.wasm binary
+*.mp3 binary
+suara/ort.wasm.bundle.min.mjs -text
